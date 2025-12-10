@@ -44,7 +44,7 @@ body {
 
 h1 {
     padding: 0px;
-    margin: 0px
+    margin: 10px
 }
 
 .firstsection .left {
@@ -74,4 +74,40 @@ button {
     color: white;
     font-size: 20px;
     border-radius: 10px;
+}
+
+.randominformation {
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+    flex-direction: column;
+}
+
+.kasten {
+    display: flex;
+    gap: 20px;
+    justify-content: space-between;
+
+}
+
+.box {
+    height: 200px;
+    width: 200px;
+    margin: 20px;
+    border-color: blue;
+    border-radius: 10px;
+    border-style: solid;
+    display:flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.boxoben {
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
 }
